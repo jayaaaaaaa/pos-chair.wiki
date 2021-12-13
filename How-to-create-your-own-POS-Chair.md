@@ -22,7 +22,7 @@ Overview
 - Follow this tutorial from Adafruit for wiring of MCP3008: https://learn.adafruit.com/mcp3008-spi-adc/python-circuitpython
 
 # Installing software and scripts
-- Clone the repository: https://github.com/jayagascon/pos-chair
+- Clone the repository: https://github.com/jayaaaaaaa/pos-chair
 
 # Connecting to ThingSpeak IoT Platform
 - Follow this tutorial to create an account and a channel on ThingSpeak: https://au.mathworks.com/help/thingspeak/collect-data-in-a-new-channel.html
